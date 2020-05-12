@@ -37,18 +37,18 @@ During text edit mode, the text edit widget grabs focus and keyboard for the tex
 Text widget can be restarted, or dialog can be dismissed as above.
 
 ## editLyricSession widget
-editLyricSession allows the user to edit text and also navigate between notes.  It takes over the keyboard and pointer, and sends keyboard events not involved with navigation to the editSvtText widget.  Events can cause navigation to other notes, and in the case the current editSvgText session is destroyed and a new one created for the new lyric.
-editLyricSession is complicated, so another object called noteTextEditSession manages it.  The lyric dialog calls methods or dispatches dialog events to the noteTextEditSession based on the lyric dialog.
+editLyricSession allows the user to edit text and also navigate between notes.  It takes over the keyboard and pointer, and sends keyboard events not involved with navigation to the editSvgText widget.  Events can cause navigation to other notes, and in the case the current editSvgText session is destroyed and a new one created for the new lyric.
 
-1. ribbonEvent => unbindKeyboardForDialog(dialog)
-2. dialog => SuiLyricEditComponent 
-3.  SuiLyricEditComponent => editLyricSession => (returns detachEditorCompletePromise )
-3. editLyricSession => pends on _lyricAddedPromise (DOM for new lyric is created)
-3. editLyricSession => editSvgText, returns (endTextEditSessionPromise)
+Events from the dialog are sent to noteTextEditSession.  Events from the editing session are sent to the dialog via. dependency injection (notifier pattern)
+
+1. SuiLyricDialog.createAndDisplay() => SuiLyricEditComponent.startEditSession => noteTextEditSession.startEditingSession => editLyricSession.editNote() returns detachEditorCompletePromise, creates addLyricComplete promise
+2. editLyricSession resolves addLyricCompletePromise => editSvtText.endTextEditSessionPromise returns promise
 
 At this point different things can happen.  If the user navigates to another note:
-1. editLyricSession => editSvgText.endSession() => resolve endTextEditSessionPromise 
-1. editLyricSession => editLyricSession._handleSkip => SyiLyricEditComponent.changed() 
-1. editLyricSession gets a new detachEditorCompletePromise 
+1. editLyricSession.handleKeydown => editSvgText.endSession() => resolve endTextEditSessionPromise 
+1. editLyricSession.handleSkip => editLyricSession._handleSkip => (DI) noteTextEditSession.notifySelectionChanged() => (DI) SuiLyricEditComponent.notifySelectionChanged
+1. editLyricSession.handleSkip  => editLyricSession.editNote... and the process starts on the next note
+
+
 
 
