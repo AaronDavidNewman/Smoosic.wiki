@@ -5,25 +5,23 @@ Menus, modal dialogs and the text editor widgets take over the keyboard, mouse a
 
 ## Menu promises from keyboard commands
 When a keyboard sequence bring up the 'slash' menu, the controller creates the menu manager.  The menu manager takes over the keyboard and creates a menu based on the next command.
-1. controller.handleKeydown => unbindKeyboardForMenu => menuMgr.slashMenuMode (returns promise)
-2. menu.complete => $trigger(menuDismiss)
-3. controller.bindEvents
+1. controller.handleKeydown => menuMgr.slashMenuMode (this) => (DI)controller.unbindKeyboardForMenu(closeMenuPromise)
+2. menu.complete => $trigger(menuDismiss) => closeMenuPromise.resolve() => controller.unbindKeyboardForDialog.then(bindEvents)
 
 ## Menu promises from Ribbon Buttons
 When a menu command is activated from a ribbon button:
-1. ribbon.executeMenuButton => controller.unbindKeyboardForMenu => menus:slashMenuMode (returns promise) 
-1. menu.complete => $('body').trigger('menuDismiss') triggers promise to resolve  
-1. promise.resolve => controller.bindEvents()
+1. ribbon.executeMenuButton => menus:slashMenuMode(controller) => (DI)controller.unbindKeyboardForMenu(closeMenuPromise)
+1. ribbon.executeMenuButton => menus.createMenu()
+1. menu.complete => $trigger(menuDismiss) => closeMenuPromise.resolve() => controller.unbindKeyboardForDialog.then(bindEvents)
 
 ## Dialogs called from Menus
 When a dialog is created from a menu, e.g. the file dialogs, the closeMenu promise is passed from the menu option to the dialog.  The dialog also pends on closeMenuPromise.  Controller rebinds keyboard events:
 
-1. controller.unbindKeyboardForMenu => menus:slashMenuMode 
-1. menu.select => SuiLoadFileDialog.pend(menuCompletePromise) 
-1. menu.select=>menu.complete()=>resolve 
+1. menus:slashMenuMode => (DI)controller.unbindKeyboardForMenu(closeMenuPromise)
+1. menu.select => new SuiLoadFileDialog(closeMenuPromise) => menu.complete() => resolve closeMenuPromise 
 1. resolve part 1:controller.then => controller.bindEvents  
 1. resolve part 2: fileDialogs => controller.unbindKeyboardForDialog
-1. dialog.complete => $trigger(dialogDismiss) => resolve => controller.bindEvents()
+1. dialog.complete => $trigger(dialogDismiss) => resolve => controller.unbindKeyboardForDialog.then(bindEvents)
 
 Dialogs can be created by the ribbon, keyboard events, or from selectable music elements (such is dialogs for dynamics and lines).
 
