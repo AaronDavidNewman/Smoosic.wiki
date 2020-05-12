@@ -49,6 +49,12 @@ At this point different things can happen.  If the user navigates to another not
 1. editLyricSession.handleSkip => editLyricSession._handleSkip => (DI) noteTextEditSession.notifySelectionChanged() => (DI) SuiLyricEditComponent.notifySelectionChanged
 1. editLyricSession.handleSkip  => editLyricSession.editNote... and the process starts on the next note
 
+If the user ends the session from the dialog UI by interacting with the dialog component:
+1. SuiLyricEditComponent.endSessionDom => editLyricSession.detach => editSvgText.endSession() triggers endTextEditSessionPromise 
+2. editLyricSession._handleSkip => (DI) noteTextEditSession.detachCompleteEvent => (DI) SuiLyricEditComponent.notifySelectionChanged() => noteTextEditSession.isRunning => SuiLyricEditComponent.endSessionDom
+
+At this point the dialog box takes over control of the events.
+
 
 
 
