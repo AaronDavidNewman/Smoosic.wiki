@@ -22,10 +22,21 @@ When a dialog is created from a menu, e.g. the file dialogs, the closeMenu promi
 1. menu.select => SuiLoadFileDialog.pend(menuCompletePromise) 
 1. menu.select=>menu.complete()=>resolve 
 1. resolve part 1:controller.then => controller.bindEvents  
-1. resolve part 2: fileDialogs => controller.unbindKeyboardForDialog)  
+1. resolve part 2: fileDialogs => controller.unbindKeyboardForDialog
 1. dialog.complete => $trigger(dialogDismiss) => resolve => controller.bindEvents()
 
 Then the controller is again handling keyboard events.
+
+## Text Edit widget
+During text edit mode, the text edit widget grabs focus and keyboard for the text entry.  The text dialog modal creates the text edit widget modal, and stays in the foreground to the text edit mode can be entered/exited.  The text modal and the edit modal interact to end or restart the editing session.
+
+1. ribbon.executeMenuButton => controller.unbindKeyboardForMenu(dialog)
+2. dialog.createText => editSvgText (returns endTextEditSessionPromise)
+3. $.dialogEndButton event => editSvgText.endSession => resolve
+
+Text widget can be restarted, or dialog can be dismissed as above.
+
+## Lyric edit widget
 
 
 
