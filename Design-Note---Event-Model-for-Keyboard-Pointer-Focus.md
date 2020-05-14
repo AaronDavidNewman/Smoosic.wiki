@@ -28,6 +28,13 @@ When a dialog is created from a menu, e.g. the file dialogs, the closeMenu promi
 
 Dialogs can be created by the ribbon, keyboard events, or from selectable music elements (such is dialogs for dynamics and lines).
 
+## Dialogs called from Tracker
+Tracker/mapper creates a map of the SVG music objects and maps them to their SMO objects, allowing users to select them with the mouse or keyboard.  When created, tracker gets an instance of the dialog factory that acts on modifiers.  When a modifier such as a slur or dynamic is selected, the tracker calls this dialog factory, as if it were activated from the ribbon or a menu.
+
+1. controller.mouseEv => tracker.selectSuggestion()
+1. tracker.selectSuggestion => (DI)controller.createModifierDialog => controller.unbindKeyboarForDialog(suiDialogFactory.createDialog)
+ 
+
 ## Text Edit widget
 During text edit mode, the text edit widget grabs focus and keyboard for the text entry.  The text dialog modal creates the text edit widget modal, and stays in the foreground to the text edit mode can be entered/exited.  The text modal and the edit modal interact to end or restart the editing session.
 
