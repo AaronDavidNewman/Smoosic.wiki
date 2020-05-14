@@ -4,24 +4,26 @@ During normal music editing, the controller handles keyboard and pointer events 
 Menus, modal dialogs and the text editor widgets take over the keyboard, mouse and focus.  They also aria-hide the other elements so tabbing does not go to un-usable elements.  In order to get in/out of this safely we use promises.  Menus sometimes create dialogs, and dialogs are created in other places and this affects who and when the promises are resolved.
 
 ## Menu promises from keyboard commands
-When a keyboard sequence bring up the 'slash' menu, the controller creates the menu manager.  The menu manager takes over the keyboard and creates a menu based on the next command.
-1. controller.handleKeydown => menuMgr.slashMenuMode (this) => (DI)controller.unbindKeyboardForMenu(closeMenuPromise)
+When a keyboard sequence bring up the 'slash' menu, the controller creates the menu manager.  The menu manager takes over the keyboard and creates a menu based on the next command.  It passes the menu promise into the menu when it is created, and the menu resolves the promise when it is dismissed.
+1. controller.handleKeydown => suiMenuManager.slashMenuMode (this) => (DI)controller.unbindKeyboardForMenu(closeMenuPromise)
+1. suiMenuManager => new suiKeySignatureMenu()
 2. menu.complete => closeMenuPromise.resolve() => ...controller.then(bindEvents)
 
 ## Menu promises from Ribbon Buttons
 When a menu command is activated from a ribbon button:
-1. ribbon.executeMenuButton => menus:slashMenuMode(controller) => (DI)controller.unbindKeyboardForMenu(closeMenuPromise)
-1. ribbon.executeMenuButton => menus.createMenu()
-1. menu.complete => closeMenuPromise.resolve() => ...controller.then(bindEvents)
+1. ribbon.executeMenuButton => suiMenuManager (controller) => (DI)controller.unbindKeyboardForMenu(closeMenuPromise)
+1. ribbon.executeMenuButton => suiMenuManager .createMenu(suiKeySignatureMenu)
+1. suiKeySignatureMenu.complete => closeMenuPromise.resolve() => ...controller.then(bindEvents)
 
 ## Dialogs called from Menus
 When a dialog is created from a menu, e.g. the file dialogs, the closeMenu promise is passed from the menu option to the dialog.  The dialog also pends on closeMenuPromise.  Controller rebinds keyboard events:
 
-1. menus:slashMenuMode => (DI)controller.unbindKeyboardForMenu(closeMenuPromise)
-1. menu.select => new SuiLoadFileDialog(closeMenuPromise)
-1. menu.complete() => resolve closeMenuPromise 
+1. suiMenuManager.slashMenuMode => (DI)controller.unbindKeyboardForMenu(closeMenuPromise)
+1. suiMenuManager.select => new SuiLoadFileDialog(closeMenuPromise)
+1. SuiLoadFileDialog.complete() => resolve closeMenuPromise 
 1. resolve part 1:controller.then => controller.bindEvents  
 1. resolve part 2: SuiLoadFileDialog.then => (DI)controller.unbindKeyboardForDialog(this)
+1. Dialog does it's thing
 1. dialog.complete => resolve => controller.then(bindEvents)
 
 Dialogs can be created by the ribbon, keyboard events, or from selectable music elements (such is dialogs for dynamics and lines).
