@@ -31,31 +31,11 @@ This example uses he lyric dialog but the text creation widget is similar.
 
 2. dialog.display => (DI)controller.unbindKeyboardForModal.  
 3. dialog.lyricEditComponentControl.startEditSession => returns promise
-1. lyricEditComponent => eventSource.bindKeydownHandler(this) ... lyrics are edited
+1. lyricEditComponent => eventSource.bindKeydownHandler(this) ... text is edited
 1. evButton(edit complete button) => lyricEditCompnonentControl.resolve()
-1. dialog.changed => eventSource.bindKeydownHandler(this) ... other 
+1. dialog.startEditSession.then()=> eventSource.bindKeydownHandler(this) ...  dialog controls
+1. when dialog is dismissed it resolves the promise for the controller and the controller takes over.
 
-There are some other objects in the call stack for the text edit dialogs, because these objects are a bit more complicated.
-
-## editLyricSession widget
-editLyricSession allows the user to edit text and also navigate between notes.  It takes over the keyboard and pointer, and sends keyboard events not involved with navigation to the editSvgText widget.  Events can cause navigation to other notes, and in the case the current editSvgText session is destroyed and a new one created for the new lyric.
-
-Events from the dialog are sent to noteTextEditSession.  Events from the editing session are sent to the dialog via. dependency injection (notifier pattern)
-
-1. SuiLyricDialog.createAndDisplay() => SuiLyricEditComponent.startEditSession => noteTextEditSession.startEditingSession => editLyricSession.editNote() returns detachEditorCompletePromise, creates addLyricComplete promise
-2. editLyricSession resolves addLyricCompletePromise => editSvtText.endTextEditSessionPromise returns promise
-
-At this point different things can happen.  If the user navigates to another note:
-1. editLyricSession.handleKeydown => editSvgText.endSession() => resolve endTextEditSessionPromise 
-1. editLyricSession.handleSkip => editLyricSession._handleSkip => (DI) noteTextEditSession.notifySelectionChanged() => (DI) SuiLyricEditComponent.notifySelectionChanged
-1. editLyricSession.handleSkip  => editLyricSession.editNote... and the process starts on the next note
-
-If the user ends the session from the dialog UI by interacting with the dialog component:
-1. SuiLyricEditComponent.endSessionDom => editLyricSession.detach => editSvgText.endSession() triggers endTextEditSessionPromise 
-2. editLyricSession._handleSkip => (DI) noteTextEditSession.detachCompleteEvent => (DI) SuiLyricEditComponent.notifySelectionChanged() => noteTextEditSession.isRunning => SuiLyricEditComponent.endSessionDom
-
-At this point the dialog box takes over control of the events.
-
-
+That is a bit of an oversimplification, because there are several objects involved with the text editor.  But that is the general event flow.
 
 
