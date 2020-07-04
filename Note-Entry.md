@@ -22,5 +22,7 @@ Note how the selection is preserved as the notes get shorter.  When you change s
 
 ![](https://imgur.com/woMw4RH.gif)
 
-When you increase the length of a note, Smoosic always 'borrows' from the next note in the measure that is eligible.  So when you double the length of the 8th note, it combines the 16th, 32nd notes to become one quarter note.
+When you increase the length of a note, Smoosic always 'borrows' from the next note in the measure that is eligible.  So when you double the length of the 8th note, it combines the 16th, and 2 32nd notes, and collapses them into a single quarter.  If Smoosic can't honor the request, it does nothing.  For instance, it can't remove the dot from a note with no dot, and it can't extend beyond the length of the measure.
+
+You can create triplets by 
 
