@@ -1,10 +1,14 @@
 There are a few ways to enter notes in Smoosic.  You can click on the piano widget keys, or you can enter notes directly from the keyboard.
 
 ## Your first Smoosical notes
+### Notes from the keyboard
 The keys a-g on the computer keyboard will enter a corresponding note, A-G, on the staff (Most key commands in Smoosic have a mnemonic device).  The default behavior is for the cursor to advance when a note is entered in this way.  (Future behavior, auto-advance can be overridden). You navigate to the notes using the keyboard navigation arrows.
 
 ![](https://imgur.com/lxR0NI7.gif)
 
+You change the octave from the keyboard using the '_' and '+' (underscore, aka shift-minus, and plus), and change notes chromatically using '-' and '=' key.  The mnemonic device for this is 'plus and minus' for raising and lowering pitches.
+
+### Notes from the piano tool
 You can also add notes to your score with the piano tool, by clicking on the corresponding notes.
 
 ![](https://imgur.com/28Lt8KQ.gif)
