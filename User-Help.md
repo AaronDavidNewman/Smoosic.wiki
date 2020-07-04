@@ -1,0 +1,1 @@
+This wiki contains the pages that give users instructions on how to use Smoosic.
