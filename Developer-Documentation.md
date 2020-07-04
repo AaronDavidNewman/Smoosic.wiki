@@ -1,0 +1,1 @@
+This sidebar will be used for design notes, and ways to change the behavior of Smoosic, either via. configuration or programatically.
