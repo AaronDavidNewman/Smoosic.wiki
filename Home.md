@@ -5,7 +5,7 @@
 Smoosic is a simple (?) but fully-functional-aspirant editor for music written in javascript.  
 The goal is to be
 easily embeddable and modifyable.  All that is required to use Smoosic in your own projects is to create the editor in a DOM.   It uses a fork of VexFlow
-project from [Smoosic Vex Flow](https://aarondavidnewman.github.io/vexflow_smoosic/) for rendering.
+project from [Smoosic Vex Flow](https://github.com/AaronDavidNewman/vexflow_smoosic/wiki) for rendering.
 
 ---
 
