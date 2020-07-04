@@ -6,7 +6,8 @@ The keys a-g on the computer keyboard will enter a corresponding note, A-G, on t
 
 ![](https://imgur.com/lxR0NI7.gif)
 
-You change the octave from the keyboard using the '_' and '+' (underscore, aka shift-minus, and plus), and change notes chromatically using '-' and '=' key.  The mnemonic device for this is 'plus and minus' for raising and lowering pitches.
+You change the octave from the keyboard using the '_' and '+' (underscore, aka shift-minus, and plus), and change notes chromatically using '-' and '=' key.  The mnemonic device for this is 'plus and minus' for raising and lowering pitches.  You can change the enharmonic spelling of the note using the 'Shift-E' (mnemonic: E for enharmonic - get it?).  And Shift-F gives you a courtesy, or cautionary, accidental (mnemonic - F comes after E).
+![](https://imgur.com/1tC94sV.gif)
 
 ### Notes from the piano tool
 You can also add notes to your score with the piano tool, by clicking on the corresponding notes.
