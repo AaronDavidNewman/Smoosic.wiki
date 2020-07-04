@@ -1,4 +1,3 @@
-# Note Entry
 There are a few ways to enter notes in Smoosic.  You can click on the piano widget keys, or you can enter notes directly from the keyboard.
 
 ## Your first Smoosical notes
