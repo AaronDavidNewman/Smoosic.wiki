@@ -26,7 +26,8 @@ When you increase the length of a note, Smoosic always 'borrows' from the next n
 
 You can create tuplets from the keyboard by typing Ctrl-3, Ctrl-5 or Ctrl-7 for triplets, quintuplets, sextuplets, respectively.  Tuplets can doubled and halved, also, where it works.  You 'untupletify' a tuplet by Ctrl-0.
 
-![](https://imgur.com/C4LHLmW.gif)
+![](https://imgur.com/uBpQwXD.gif)
+
 
 
 
