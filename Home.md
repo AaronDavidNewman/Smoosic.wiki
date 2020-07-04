@@ -11,7 +11,7 @@ project from [GitHub Vex Flow](https://github.com/0xfe/vexflow) for rendering
 
 You can see smoosic in action here:
 
-[Editor Demo](https://aarondavidnewman.github.io/Smoosic/build/html/smoosic.html)
+[Smoosic](https://aarondavidnewman.github.io/Smoosic/build/html/smoosic.html)
 
 ---
 
@@ -22,7 +22,7 @@ If you want to use it in your own projects, a good place to start are the unit t
 ---
 
 Instructions on how to use smoosic:
-[Editor Commands and Key Mappings](https://aarondavidnewman.github.io/Smoosic/build/docs/helpfile.html)
+[User Help](https://github.com/AaronDavidNewman/Smoosic/wiki/User-Help)
 
 ---
 
