@@ -1,4 +1,4 @@
-# Smoosic Documentation
+# Smoosic
 ### [User Help](User Help)
 [Note Entry](Note Entry)
 ### Developer Help
