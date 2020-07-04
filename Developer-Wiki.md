@@ -1,0 +1,5 @@
+## Developer wiki
+
+[Keyboard and Mouse Events](https://github.com/AaronDavidNewman/Smoosic/wiki/Design-note:-Keyboard-and-mouse-events)
+
+[Auto-generated documentation](https://github.com/AaronDavidNewman/Smoosic/wiki/Source-Documentation)
