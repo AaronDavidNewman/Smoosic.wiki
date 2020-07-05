@@ -16,3 +16,20 @@ When you increase the length of a note, Smoosic always 'borrows' from the next n
 You can create tuplets from the keyboard by typing Ctrl-3, Ctrl-5 or Ctrl-7 for triplets, quintuplets, and septuplets, respectively.  Individual notes in a tuplet can be doubled and halved with the duration keys '-' (minus) and '=' (equals), just like non-tuplets.  You 'untupletify' a tuplet by Ctrl-0.
 
 ![](https://imgur.com/uBpQwXD.gif)
+
+## Changing note length with piano widget
+The piano widget is shown when the application starts, and can be restored from the left menu 'Piano' button when closed.
+
+You can double or halve note duration, or add dot duration, to a note using the piano tool. 
+
+![](https://imgur.com/Rw4yDxP.gif)
+
+## Changing note length from the button ribbon
+All the duration commands can be accomplished from the ribbon buttons.  
+
+![](https://imgur.com/n9bmamg.gif)
+
+Note that the equivalent keyboard commands are also indicated on the right of each button, when it's available.  (there are only so many keys, so there are some ribbon buttons with no key shortcut). 
+
+
+
