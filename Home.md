@@ -11,7 +11,7 @@ project from [Smoosic Vex Flow](https://github.com/AaronDavidNewman/vexflow_smoo
 
 You can see smoosic in action here:
 
-[Smoosic](https://aarondavidnewman.github.io/Smoosic/build/html/smoosic.html)
+[Smoosic](https://aarondavidnewman.github.io/Smoosic/release/html/smoosic.html)
 
 ---
 
