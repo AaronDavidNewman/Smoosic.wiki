@@ -1,7 +1,7 @@
 Note duration in Smoosic is done by changing the duration of an existing note.  Usually, doubling the duration or cutting it in two, or adding a dot - duration to a note.  You can also create tuplets for uneven sets of notes (3, 5, or 7).
 
 ## Changing note length
-You can change the length of notes using the ',' and '.' (comma and period) keys, which halve and double the note lengths, respectively.  You can add a dot to the length of the note (multiplying length by 3/2) or remove a dot (multiply length by 2/3) using the '>' and '<'.  The mnemonic device for these is '>' makes more note.  '<' makes less note.  (On most QWERTY keyboards, comma shifted is '<' and period shifted is '>').
+You can change the length of notes using the ',' and '.' (comma and period) keys, which halve and double the note lengths, respectively.  You can add a dot to the length of the note (multiplying length by 3/2 for the first dot, and 3/4 for the second dot, if you like to think of it that way) or remove a dot, using the '>' and '<'.  The mnemonic device for these is '>' makes note duration greater.  '<' makes note duration...less.  (On most QWERTY keyboards, comma shifted is '<' and period shifted is '>').
 
 ![](https://imgur.com/5ZWq2Xe.gif)
 
