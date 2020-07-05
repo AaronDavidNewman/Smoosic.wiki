@@ -1,7 +1,5 @@
 # Smoosic
 
-### [User Help](https://github.com/AaronDavidNewman/Smoosic/wiki/User-Help)
-This wiki contains the pages that give users instructions on how to use Smoosic.
 
 [Quick Start](https://github.com/AaronDavidNewman/Smoosic/wiki/Quick-Start) - Learn where things are, and start creating right away.
 
