@@ -2,6 +2,7 @@
 
 ### [User Help](https://github.com/AaronDavidNewman/Smoosic/wiki/User-Help)
 [Note Entry - Pitches](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry)
+
 [Note Entry - Duration](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry---Duration)
 
 ### [Developer Help](https://github.com/AaronDavidNewman/Smoosic/wiki/Developer-Wiki)
