@@ -1,17 +1,19 @@
-### Interactive UI
-There are different ways to interact with the application.  Many operations can be done multiple ways, but there are some conventions.
+### Quick start guide
+If you don't like to read instructions, this is a cook's tour of Smoosic.
 
-*  Many operations can be done with the keyboard, as described in each section.
+*  One of buttons on the left is called 'File'.  Click on it. Th menu items before 'cancel' are pre-canned projects that you can use as a template to get you started.
 
-*   The ribbon buttons with a thick blue border expand to produce more buttons.  If there is also a hotkey for the selected action, it is on the right side of the button.
+* The cursor keys will navigate you to the different notes.
 
-*  Some buttons or musical elements bring up a dialog box or menu.  Dialogs and menus are 'modal' - that is, they don't let you do anything until you have dismissed it by canceling or clicking 'OK'.  Hitting 'escape' will also cancel.  Most of the buttons on the left bring up a menu or dialog.
+* Letters a-g on the computer keyboard change the note to those pitches
 
-Note that you can move the dialog boxes around with the grippy in the upper left.  This can be useful if the dialog is blocking something you want to see.
+*  'Insert' adds a new, blank measure.
 
-* There are a few 'instant gratification' buttons for playing the music, refreshing the screen or changing the zoom level.
+*   The ribbon of thick blue buttons on the top expand to button groups, that contain most of the functionality of Smoosic.  
 
-*  The menu buttons have hot keys on the right.  The buttons that have 2 keys, a '/' (forward-slash) followed by a letter, bring up the 'slash' menus.  
+*  The buttons on the left bring up menus or dialogs that do basically what the buttons say.
+
+* There are a few 'instant gratification' buttons for playing the music, refreshing the screen or changing the zoom level on the left part of the ribbon.
 
 ### Selecting things
 Almost all operations in Smoosic act on the selected music.  You can select notes in different ways:
