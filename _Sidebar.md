@@ -1,15 +1,18 @@
 # Smoosic
 
+### [User Help](https://github.com/AaronDavidNewman/Smoosic/wiki/User-Help)
+If you want to use Smoosic to create music right-away.
 
-[Quick Start](https://github.com/AaronDavidNewman/Smoosic/wiki/Quick-Start) - Learn where things are, and start creating right away.
+[Quick Start](https://github.com/AaronDavidNewman/Smoosic/wiki/Quick-Start)
 
-[Selections](https://github.com/AaronDavidNewman/Smoosic/wiki/Selections) - How to select music and other things in Smoosic.
+[Selections](https://github.com/AaronDavidNewman/Smoosic/wiki/Selections)
 
-[Note Entry - Pitches](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry) - Different ways to enter notes.
+[Note Entry - Pitches](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry)
 
-[Note Entry - Duration](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry---Duration) - Changing the duration of notes.
+[Note Entry - Duration](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry---Duration)
 
 ### [Developer Help](https://github.com/AaronDavidNewman/Smoosic/wiki/Developer-Wiki)
+If you want to take Smoosic home with you and make it your own.
 
 [Keyboard and Mouse Events](https://github.com/AaronDavidNewman/Smoosic/wiki/Design-note:-Keyboard-and-mouse-events)
 
