@@ -1,7 +1,7 @@
 # Smoosic
 
 ### [User Help](https://github.com/AaronDavidNewman/Smoosic/wiki/User-Help)
-[Note Entry](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry)
+[Note Entry - Pitches](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry)
 
 ### [Developer Help](https://github.com/AaronDavidNewman/Smoosic/wiki/Developer-Wiki)
 [Keyboard and Mouse Events](https://github.com/AaronDavidNewman/Smoosic/wiki/Design-note:-Keyboard-and-mouse-events)
