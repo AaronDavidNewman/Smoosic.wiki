@@ -7,7 +7,7 @@ If you want to use Smoosic to create music right-away.
 
 [Selections](https://github.com/AaronDavidNewman/Smoosic/wiki/Selections)
 
-[Note Entry - Pitches](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry)
+[Note Entry - Pitches](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry---Pitches)
 
 [Note Entry - Duration](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry---Duration)
 
