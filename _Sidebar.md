@@ -1,6 +1,8 @@
 # Smoosic
 
 ### [User Help](https://github.com/AaronDavidNewman/Smoosic/wiki/User-Help)
+[Quick Start](https://github.com/AaronDavidNewman/Smoosic/wiki/Quick-Start)
+
 [Note Entry - Pitches](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry---Pitches)
 
 [Note Entry - Duration](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry---Duration)
