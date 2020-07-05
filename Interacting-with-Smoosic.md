@@ -17,7 +17,7 @@ If you don't like to read instructions, this is a cook's tour of Smoosic.
 
 * The piano tool is an alternate way of entering music, or can be dismissed by the close button in the lower left.
 
-![] (https://imgur.com/nP16PMI.gif)
+![](https://imgur.com/nP16PMI.gif)
 
 ### Selecting things
 Almost all operations in Smoosic act on the selected music.  You can select notes in different ways:
