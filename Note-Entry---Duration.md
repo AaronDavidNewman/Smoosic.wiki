@@ -1,1 +1,16 @@
 Note duration in Smoosic is done by changing the duration of an existing note.  Usually, doubling the duration or cutting it in two, or adding a dot - duration to a note.  You can also create tuplets for uneven sets of notes (3, 5, or 7).
+
+## Changing note length
+You can change the length of notes using the ',' and '.' (comma and period) keys, which halve and double the note lengths, respectively.  You can add a dot to the length of the note (multiplying length by 3/2) or remove a dot (multiply length by 2/3) using the '>' and '<'.  The mnemonic device for these is '>' makes more note.  '<' makes less note.  (On most QWERTY keyboards, comma shifted is '<' and period shifted is '>').
+
+![](https://imgur.com/5ZWq2Xe.gif)
+
+Note how the selection is preserved as the notes get shorter.  When you change something, Smoosic will try to keep the selection as close as possible to what you had.  You can use the cursor navigation keys to move to a specific selected note.
+
+![](https://imgur.com/woMw4RH.gif)
+
+When you increase the length of a note, Smoosic always 'borrows' from the next note in the measure that is eligible.  So when you double the length of the 8th note, it combines the 16th, and 2 32nd notes, and collapses them into a single quarter.  If Smoosic can't honor the request, it does nothing.  For instance, it can't remove the dot from a note with no dot, and it can't extend beyond the length of the measure.
+
+You can create tuplets from the keyboard by typing Ctrl-3, Ctrl-5 or Ctrl-7 for triplets, quintuplets, sextuplets, respectively.  Tuplets can doubled and halved, also, where it works.  You 'untupletify' a tuplet by Ctrl-0.
+
+![](https://imgur.com/uBpQwXD.gif)
