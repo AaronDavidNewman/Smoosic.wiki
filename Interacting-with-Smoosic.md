@@ -15,6 +15,10 @@ If you don't like to read instructions, this is a cook's tour of Smoosic.
 
 * There are a few 'instant gratification' buttons for playing the music, refreshing the screen or changing the zoom level on the left part of the ribbon.
 
+* The piano tool is an alternate way of entering music, or can be dismissed by the close button in the lower left.
+
+![] (https://imgur.com/nP16PMI.gif)
+
 ### Selecting things
 Almost all operations in Smoosic act on the selected music.  You can select notes in different ways:
 1. with the computer mouse
