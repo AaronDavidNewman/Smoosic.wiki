@@ -1,5 +1,5 @@
 ### Quick start guide
-If you don't like to read instructions, this is a cook's tour of Smoosic was made for you.
+If you don't like to read instructions, this cook's tour of Smoosic was made for you.
 
 *  One of buttons on the left is called 'File'.  Click on it. The menu items before 'cancel' are pre-canned projects that you can use as a template to get you started.
 
