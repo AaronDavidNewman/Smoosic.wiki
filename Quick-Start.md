@@ -7,7 +7,7 @@ If you don't like to read instructions, this cook's tour of Smoosic was made for
 
 * Letters a-g on the computer keyboard change the note to those pitches
 
-*  'Insert' adds a new, blank measure.
+*  'Insert' or Ctrl+i adds a new, blank measure.  Delete or Ctrl+d deletes a measure.
 
 *   The ribbon of thick blue buttons on the top expand to button groups, that contain most of the functionality of Smoosic.  
 
