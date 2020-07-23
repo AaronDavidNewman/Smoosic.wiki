@@ -8,7 +8,7 @@ Text blocks, also called 'Score text' because it is not tied to a musical elemen
 
 You create a text block by selecting the big 'T' on the text ribbon, with the cursor symbol (diagram).  You enter the text as you like it (only a single line is supported right now, if you want multiple lines you have to stack them).  
 
-![] (https://imgur.com/kSMHoDl.png)
+![](https://imgur.com/kSMHoDl.png)
 
 
 
