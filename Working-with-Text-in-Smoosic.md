@@ -24,5 +24,7 @@ Chord changes button is in the same ribbon group as lyrics, and the editing expe
 
 Right now chord symbol entry is not too WYSIWYG - the actual chord rendering is done when the editing mode is done, which is a bit annoying.  I will be improving this as time goes on.
 
+![](https://imgur.com/a2ldLDX)
+
 
 
