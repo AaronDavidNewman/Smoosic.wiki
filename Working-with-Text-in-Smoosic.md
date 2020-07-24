@@ -10,7 +10,12 @@ You create a text block by selecting the big 'T' on the text ribbon, with the cu
 
 ![](https://imgur.com/kSMHoDl.png)
 
+## Lyrics
+Lyrics are entered by clicking on the lyrics button (do-re-mi).  Lyrics are entered per note.  When you hit space bar or - sign, the focus is advanced to the next note/lyric.  A '-' sign by itself in a lyric gives you a horizontal line.  When you want to leave lyric editing mode, just like other text entry modes, click on the 'Done editing' button on the dialog. Note that the dialog can be moved around if it interferes with the music you are trying to edit.  (This is true of all dialog boxes in Smoosic.)  The final dialog box allows you to switch to a different verse.
 
+![](https://imgur.com/FfKOUUQ.png)
+
+## Chord changes
 
 
 
