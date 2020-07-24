@@ -1,5 +1,5 @@
-## Text in Smoosic
-Working with text in Smoosic is a bit of a different experience than editing music notation.  While you are entering, moving. or resizing the text, normal navigation with the cursor keys and music entry is suspended, and only the text you are working with is fully visible.  There is a dialog box with a few limited options, such as exiting text-entry mode.  This is true of text block, lyrics, and chords.  Once you finish entering the text, you get a different dialog box similar to the one you can use to edit modifiers such as slurs, crescendos, etc.
+## Text Modes in Smoosic
+Working with text in Smoosic is slightly different experience than editing music notation.  While you are entering, moving. or resizing the text, normal navigation with the cursor keys and music entry is suspended, and only the text you are working with is fully visible.  There is a dialog box with a few limited options, such as exiting text-entry mode.  This is true of text block, lyrics, and chords.  Once you finish entering the text, you get a different dialog box similar to the one you can use to edit modifiers such as slurs, crescendos, etc.
 
 ![](https://imgur.com/EKDIUi5.png)
 
@@ -16,7 +16,13 @@ Lyrics are entered by clicking on the lyrics button (do-re-mi).  Lyrics are ente
 ![](https://imgur.com/FfKOUUQ.png)
 
 ## Chord changes
+Chord changes button is in the same ribbon group as lyrics, and the editing experience is pretty similar.  There are some magic key strokes:
+**  ^ (shift-6) starts or ends superscript mode
+** %  (shift-5) starts or ends subscript mode
+** If you immediately follow subscript mode by superscript mode, the scripts are 'stacked'.
+** b, # result in their respective symbols.
 
+Right now chord symbol entry is not too WYSIWYG - the actual chord rendering is done when the editing mode is done, which is a bit annoying.  I will be improving this as time goes on.
 
 
 
