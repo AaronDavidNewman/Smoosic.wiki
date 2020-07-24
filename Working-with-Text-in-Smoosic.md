@@ -17,10 +17,10 @@ Lyrics are entered by clicking on the lyrics button (do-re-mi).  Lyrics are ente
 
 ## Chord changes
 Chord changes button is in the same ribbon group as lyrics, and the editing experience is pretty similar.  There are some magic key strokes:
-**  ^ (shift-6) starts or ends superscript mode
-** %  (shift-5) starts or ends subscript mode
-** If you immediately follow subscript mode by superscript mode, the scripts are 'stacked'.
-** b, # result in their respective symbols.
++  ^ (shift-6) starts or ends superscript mode
++ %  (shift-5) starts or ends subscript mode
++ If you immediately follow subscript mode by superscript mode, the scripts are 'stacked'.
++ b, #, + , (, ) , '/' result in their respective symbols.
 
 Right now chord symbol entry is not too WYSIWYG - the actual chord rendering is done when the editing mode is done, which is a bit annoying.  I will be improving this as time goes on.
 
