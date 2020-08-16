@@ -1,0 +1,20 @@
+I've created some graphical tools that will make it easier for translators to create and maintain translations.
+
+Translations for the Smoosic UI are stored in JSON files that are part of the source of the project.  When you switch languages as a user, Smoosic replaces the English strings with that of your language of choice in dialogs, menus, and the ribbon buttons.  It will even switch direction right-to-left for languages that work that way (for the UI, not the music!)
+
+The convention for naming these files is:
+`language_xx.js`
+where 'xx' is the ISO-639 language code for your language, e.g. fr for French, es for Spanish, etc.  (I may incorporate dialects, e.g. es-mx for Mexican dialect of Spanish, but for now it's just the language code).
+
+If a translation file doesn't exist for your language, you can seed it with the English one (or a different one, if you want).  So you would copy `src/ui/i18n/language_en.js` to `src/ui/i18n/language_es.js`, for instance. Then add the file to the gruntfile under  the 'src' section (Grunt builds the library from source.  Even if you've never used this, you can just follow the pattern).  You also need to add the string to the language.js file, e.g.
+
+``` javascript
+class SmoLanguage {
+...
+  static get es() {
+    var strings = JSON.parse(smoLanguageStringEs);
+    var rv = {dir:'ltr',strings:strings,helpHtml:{}};
+    return rv;
+   }
+```
+
