@@ -1,12 +1,27 @@
-## Translation Files
+## Translation Editor
 I've created some graphical tools that will make it easier for translators to create and maintain translations.
 
 Translations for the Smoosic UI are stored in JSON files that are part of the source of the project.  When you switch languages as a user, Smoosic replaces the English strings with that of your language of choice in dialogs, menus, and the ribbon buttons.  It will even switch direction right-to-left for languages that work that way (for the UI, not the music!)
 
 Editing large JSON files is no fun, so I created a little widget to help with this.  You can get to the page by adding `?translate=xx` to the Smoosic URL, where 'xx' ISO-639 language code for your language (If you are creating a new translation from whole cloth, instructions are listed below).
 
-![] [https://imgur.com/IeDCfAv.png]
 
+Note: this is about editing the strings used in the application.  Help files are also included in the translation files, but the method for creating those is a bit different.
+
+![](https://imgur.com/IeDCfAv.png)
+
+There are separate entries for each dialog, menu, and ribbon button that contains text.  Each entry contains 3 columns:
+* the variable or id in the source code that identifies this text in the application.  This might be similar to the English text, or somewhat cryptic, depending on that the value is used for.
+* the English string for the value.
+* the editable Language-specific string for the value.  If the value has not been translated yet, you will just see the English text in an input box with a green outline.
+
+![] (https://imgur.com/XrsGIos.png)
+
+## Saving your changes
+
+Once you are done editing the file, you click the submit button to slurp all the text into a new JSON file.  Then you just have to copy the existing JSON file to the source file and paste it.
+
+![] (https://imgur.com/vzWnS0v.png)
 
 The convention for naming these files is:
 `language_xx.js`
