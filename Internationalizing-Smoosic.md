@@ -15,15 +15,17 @@ There are separate entries for each dialog, menu, and ribbon button that contain
 * the English string for the value.
 * the editable Language-specific string for the value.  If the value has not been translated yet, you will just see the English text in an input box with a green outline.
 
-![] (https://imgur.com/XrsGIos.png)
+![](https://imgur.com/XrsGIos.png)
 
 ## Saving your changes
 
-Once you are done editing the file, you click the submit button to slurp all the text into a new JSON file.  Then you just have to copy the existing JSON file to the source file and paste it.
+Once you are done editing the file, you click the submit button to slurp all the text into a new JSON file.  Then you just have to copy the existing JSON file to the source file and paste it between the backticks, replacing the original text.
 
-![] (https://imgur.com/vzWnS0v.png)
+![](https://imgur.com/vzWnS0v.png)
 
-The convention for naming these files is:
+## Creating a new language file
+
+The convention for naming language files is:
 `language_xx.js`
 where 'xx' is the ISO-639 language code for your language, e.g. fr for French, es for Spanish, etc.  (I may incorporate dialects, e.g. es-mx for Mexican dialect of Spanish, but for now it's just the language code).
 
@@ -38,4 +40,7 @@ class SmoLanguage {
     return rv;
    }
 ```
+You did it! The language should now be available in the language editor, and also in the language menu in the application.
 
+## Help Files
+Help files are created using GitHub markdown, e.g. this help file.  Since they are just long prose, translating them is a bit more straightforward.  You can see examples of this in the language_en.js file.  My advice would be to clone this Wiki and do your translations there.  I have a utility that converts the MD to HTML for the inline application help.  I will also link to it from here.
