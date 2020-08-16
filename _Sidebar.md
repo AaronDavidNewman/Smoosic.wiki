@@ -16,6 +16,8 @@ If you want to use Smoosic to create music right-away.
 ### [Developer Help](https://github.com/AaronDavidNewman/Smoosic/wiki/Developer-Wiki)
 If you want to take Smoosic home with you and make it your own.
 
+[Internationalizing Smoosic](https://github.com/AaronDavidNewman/Smoosic/wiki/Internationalizing-Smoosic)
+
 [Keyboard and Mouse Events](https://github.com/AaronDavidNewman/Smoosic/wiki/Design-note:-Keyboard-and-mouse-events)
 
 [Auto-generated documentation](https://github.com/AaronDavidNewman/Smoosic/wiki/Source-Documentation)
