@@ -1,5 +1,8 @@
 # Smoosic
 
+### [What's New?](https://github.com/AaronDavidNewman/Smoosic/wiki/What's-New)
+How is the world treating you?
+
 ### [User Help](https://github.com/AaronDavidNewman/Smoosic/wiki/User-Help)
 If you want to use Smoosic to create music right-away.
 
