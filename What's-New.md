@@ -1,7 +1,6 @@
-How is the world treating you?
+How is the world treating you?  Updated 10-3-2020
 ## October, 2020
-Text overhaul
-[][https://github.com/AaronDavidNewman/Smoosic/wiki/October,-2020]
+[Text Overhaul (WIP) ](https://github.com/AaronDavidNewman/Smoosic/wiki/October,-2020)
 
 ## August 15, 2020
 Translation Editor
