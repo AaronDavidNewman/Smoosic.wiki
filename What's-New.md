@@ -1,4 +1,7 @@
 How is the world treating you?
+## October, 2020
+Text overhaul
+[][https://github.com/AaronDavidNewman/Smoosic/wiki/October,-2020]
 
 ## August 15, 2020
 Translation Editor
