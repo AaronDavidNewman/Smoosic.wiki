@@ -1,7 +1,7 @@
 
 
 ### Edit
-This section is out of date.  I have completely revamped the text handling and I am working on updated documentation.  The basic flow is the same, but the editors have been improved and are more like text editors in other drawing programs.  In particular, there are dropdowns for the special formatting - escape characters are no longer required.
+This section is out of date.  I have completely revamped the text handling and I am working on updated documentation.  The basic flow is the same, but the editors have been improved and are more like text editors in other drawing programs.  In particular, there are dropdowns for the special formatting - escape characters are no longer required.  And the text is not edited in place in the music area, it is not a modal dialog.
 
 ## Text Modes in Smoosic
 
