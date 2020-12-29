@@ -1,6 +1,8 @@
 # Smoosic
 
-**Note**: some structural changes going on in the wiki and distribution.  Please let me know about broken links.
+Smoosic is under active development.  Want to see [what's new](https://github.com/AaronDavidNewman/Smoosic/wiki/What's-New)?
+
+---
 
 Smoosic is a simple (?) but fully-functional-aspirant editor for music written in javascript.  
 The goal is to be
