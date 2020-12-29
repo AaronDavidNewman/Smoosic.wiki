@@ -1,4 +1,10 @@
+
+
+### Edit
+This section is out of date.  I have completely revamped the text handling and I am working on updated documentation.  The basic flow is the same, but the editors have been improved and are more like text editors in other drawing programs.  In particular, there are dropdowns for the special formatting - escape characters are no longer required.
+
 ## Text Modes in Smoosic
+
 Working with text in Smoosic is slightly different experience than editing music notation.  While you are entering, moving. or resizing the text, normal navigation with the cursor keys and music entry is suspended, and only the text you are working with is fully visible.  There is a dialog box with a few limited options, such as exiting text-entry mode.  This is true of text block, lyrics, and chords.  Once you finish entering the text, you get a different dialog box similar to the one you can use to edit modifiers such as slurs, crescendos, etc.
 
 ![](https://imgur.com/EKDIUi5.png)
