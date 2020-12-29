@@ -1,6 +1,8 @@
 How is the world treating you?  Updated 12-29-2020
 ## December, 2020
-[Score view and other improvements](https://github.com/AaronDavidNewman/Smoosic/wiki/Score-View-changes,-Dec.-2020)
+[Actions and automation](https://github.com/AaronDavidNewman/Smoosic/wiki/Actions-and-Automation) - generate scripts for automation and testing
+
+[Score view and other improvements](https://github.com/AaronDavidNewman/Smoosic/wiki/Score-View-changes,-Dec.-2020) - features for score management and (eventually) parts.
 
 ## October, 2020
 [Text Overhaul (WIP) ](https://github.com/AaronDavidNewman/Smoosic/wiki/October,-2020)
