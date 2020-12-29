@@ -1,4 +1,4 @@
-How is the world treating you?  Updated 10-3-2020
+How is the world treating you?  Updated 12-29-2020
 ## December, 2020
 [Score view and other improvements](https://github.com/AaronDavidNewman/Smoosic/wiki/Score-View-changes,-Dec.-2020)
 
