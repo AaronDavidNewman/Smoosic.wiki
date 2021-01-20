@@ -1,4 +1,7 @@
-How is the world treating you?  Updated 12-29-2020
+How is the world treating you?  Updated 1-19-2021
+
+## Jan, 2020
+[Music XML] (https://github.com/AaronDavidNewman/Smoosic/wiki/Music-XML-Input) - input, and eventually output, music XML
 ## December, 2020
 [Actions and automation](https://github.com/AaronDavidNewman/Smoosic/wiki/Actions-and-Automation) - generate scripts for automation and testing
 
