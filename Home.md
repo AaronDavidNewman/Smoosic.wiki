@@ -4,7 +4,8 @@ Smoosic is under active development.  Want to see [what's new](https://github.co
 
 ---
 
-Smoosic is a simple (?) but fully-functional-aspirant editor for music written in javascript.  
+Smoosic is a _still_ a simple (?) but fully-functional-aspirant editor for music written in javascript.  But really, it's a javascript music creation API (see the main page).
+
 The goal is to be
 easily embeddable and modifyable.  All that is required to use Smoosic in your own projects is to create the editor in a DOM.   It uses a fork of VexFlow
 project from [Smoosic Vex Flow](https://github.com/AaronDavidNewman/vexflow_smoosic/wiki) for rendering.
@@ -16,10 +17,6 @@ You can see smoosic in action here:
 [Smoosic](https://aarondavidnewman.github.io/Smoosic/release/html/smoosic.html)
 
 ---
-
-If you want to use it in your own projects, a good place to start are the unit tests.  They are here:
-
-[Unit Tests](https://aarondavidnewman.github.io/Smoosic/build/html/tests.html)
 
 ---
 
