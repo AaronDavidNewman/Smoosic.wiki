@@ -19,8 +19,6 @@ You can see smoosic in action here:
 ---
 Instructions on how to use the API and make it do things:
 
-I created the following pens to help demonstrate how to use it.
-
 [Smoosic API](https://codepen.io/aarondavidnewman/pen/gOLgNEv)  This creates a simple HTML container, and renders a score in it.  It demonstrates the mimimal objects you need to create, and how to update the model in such a way that your changes get rendered.
 
 [Load Score](https://codepen.io/aarondavidnewman/pen/XWNpLGJ)  This demonstrates how to load a pre-made score and render it.
