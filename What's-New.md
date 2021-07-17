@@ -1,5 +1,31 @@
-How is the world treating you?  Updated 1-19-2021
+How is the world treating you?  Updated 7-15-2021
 
+## Webpack and general rewrite (July, 2021)
+2 ways to do a thing, right and over.  Some aspects of Smoosic need a fresh iteration before I can go much further.
+
+First big change, moving from concat to webpack.  I realize now why people use it.  There's no other way to check for defined/unused symbols with a bunch of 
+scripts that don't know about each other.
+
+Once I am in webpack-land, I can start moving the SMO music files to typescript.  Right now it is too easy to pass an Ornament when an Articulation is expected, etc.
+
+While doing this, I expect to revisit the object model.  2 things that I did not consider in the first go-round:
+1.  Formatting can be score or part-specific, and can be score-wide or page-wide
+2.  Modifiers can be mapped to a specific note/measure, or the column, and can also be per part or per score.
+3.  Some attributes of objects are generated while rendering, others are serialized and persist.
+
+Out of consideration for those who use Smoosic currently, and fear that it won't work out, I'm doing this work on a separate branch.  I expect existing Smoosic files will be backwards-compatible.  I will try to minimize the impact on existing codes.
+
+## UI improvements and bug fixes (April 3, 2021)  
+
+Background Rendering, Lyrics/Multi-Voice/Scrolling improvements and bug fixes.
+
+Rendering longer scores, even just a page or 2, was frustrating.  It can take several seconds to re-render the entire score.  We now render in the background, with a progress bar, allowing one to edit while the score is rendering.  Full re-render timer is pro-rated on render time, so you get more editing time.
+
+Fixed some bugs with xml import/export.
+
+Added measure-add dialog, for multiple measures.
+
+[Smoosic Application](https://aarondavidnewman.github.io/Smoosic/release/html/smoosic.html)
 ## Feb, 2021
 
 Introducing...the Smoosic API.  I've made a few minor tweaks in the initialzaiton that make it possible to create a library version of Smoosic.  This has no native GUI, so you can create your own, or just call the API and render some music.  
