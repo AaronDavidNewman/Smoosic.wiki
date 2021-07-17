@@ -1,5 +1,7 @@
 How is the world treating you?  Updated 7-15-2021
 
+News and views about the [Smoosic Application](https://aarondavidnewman.github.io/Smoosic/release/html/smoosic.html) and [Smoosic Library](https://codepen.io/aarondavidnewman/pen/WNoRqgg)
+
 ## Webpack and general rewrite (July, 2021)
 2 ways to do a thing, right and over.  Some aspects of Smoosic need a fresh iteration before I can go much further.
 
