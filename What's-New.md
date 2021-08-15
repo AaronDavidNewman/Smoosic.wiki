@@ -2,6 +2,11 @@ How is the world treating you?  Updated 7-15-2021
 
 News and views about the [Smoosic Application](https://aarondavidnewman.github.io/Smoosic/release/html/smoosic.html) and [Smoosic Library](https://codepen.io/aarondavidnewman/pen/WNoRqgg)
 
+## Webpack migration complete (August, 2021)
+Typescript migration underway.  Most SMO files are already migrated.  Pens have been updated to reflect the new build target.
+
+If you are using the library, the biggest change will be mangling the 'Smo' namespace in your references to Smoosic types.
+
 ## Webpack and general rewrite (July, 2021)
 2 ways to do a thing, right and over.  Some aspects of Smoosic need a fresh iteration before I can go much further.
 
