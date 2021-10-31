@@ -1,6 +1,8 @@
-How is the world treating you?  Updated 8-15-2021
-
+How is the world treating you?  Updated 10-31-2021
 News and views about the [Smoosic Application](https://aarondavidnewman.github.io/Smoosic/release/html/smoosic.html) and [Smoosic Library](https://codepen.io/aarondavidnewman/pen/WNoRqgg)
+
+## Typescript migration complete (Halloween, 2021)
+All of the project files have been rewritten in Typescript.  The UI, particularly the dialog and menus, have been redone in a more component-friendly way.  I expect to create new pens that describe how to create new UI elements, and modify existing ones.
 
 ## Webpack migration complete (August, 2021)
 Typescript migration underway.  Most SMO files are already migrated.  Pens have been updated to reflect the new build target.
