@@ -1,3 +1,6 @@
+EDIT:
+The translation editor is available by specifying `'mode:"translate"'` in the configuration file, not through the query string.  See here for [an example translation editor](https://codepen.io/aarondavidnewman/pen/yLomeMK).  If you don't want to check the translation in as a PR, you can just email me the translation file directly from the example, and I'll do it.
+
 ## Translation Editor
 I've created some graphical tools that will make it easier for translators to create and maintain translations.
 
