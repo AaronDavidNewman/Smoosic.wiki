@@ -1,3 +1,6 @@
+<sub>[Github site](https://github.com/AaronDavidNewman/smoosic) | [source documentation](https://aarondavidnewman.github.io/Smoosic/release/docs/modules.html) | [change notes](https://aarondavidnewman.github.io/Smoosic/changes.html) | [application](https://aarondavidnewman.github.io/Smoosic/release/html/smoosic.html)<sub> 
+
+
 # Smoosic
 
 Smoosic is under active development.  Want to see [what's new](https://github.com/AaronDavidNewman/Smoosic/wiki/What's-New)?
