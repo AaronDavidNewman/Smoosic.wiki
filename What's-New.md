@@ -1,4 +1,5 @@
-How is the world treating you?  Updated 10-31-2021
+How is the world treating you?  Updated 11-20-2022
+
 News and views about the [Smoosic Application](https://aarondavidnewman.github.io/Smoosic/release/html/smoosic.html) and [Smoosic Library](https://codepen.io/aarondavidnewman/pen/WNoRqgg)
 
 ### November, 2022
