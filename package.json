@@ -1,0 +1,29 @@
+{
+  "name": "smoosic.wiki",
+  "version": "1.0.0",
+  "description": "Documentation for Smoosic",
+  "main": "Gruntfile.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AaronDavidNewman/Smoosic.wiki.git"
+  },
+  "keywords": [
+    "music",
+    "notation",
+    "documentation",
+    "markdown"
+  ],
+  "author": "aarondnewman@gmail.com",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AaronDavidNewman/Smoosic.wiki/issues"
+  },
+  "homepage": "https://github.com/AaronDavidNewman/Smoosic.wiki#readme",
+  "devDependencies": {
+    "grunt": "^1.2.0",
+    "grunt-markdown": "^0.7.0"
+  }
+}
