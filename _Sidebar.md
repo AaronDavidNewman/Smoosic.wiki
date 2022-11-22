@@ -8,16 +8,10 @@ If you want to use Smoosic to create music right-away.
 
 [Quick Start](https://github.com/AaronDavidNewman/Smoosic/wiki/Quick-Start)
 
-[Selections](https://github.com/AaronDavidNewman/Smoosic/wiki/Selections)
-
-[Note Entry - Pitches](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry---Pitches)
-
-[Note Entry - Duration](https://github.com/AaronDavidNewman/Smoosic/wiki/Note-Entry---Duration)
-
 [Working with Text](https://github.com/AaronDavidNewman/Smoosic/wiki/Working-with-Text-in-Smoosic)
 
 ### [Developer Help](https://github.com/AaronDavidNewman/Smoosic/wiki/Developer-Wiki)
-If you want to take Smoosic home with you and make it your own.
+If you want to take Smoosic home with you and make it your own.  (needs update)
 
 [Internationalizing Smoosic](https://github.com/AaronDavidNewman/Smoosic/wiki/Internationalizing-Smoosic)
 
