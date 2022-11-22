@@ -32,7 +32,7 @@ Instructions on how to use the API and make it do things:
 
 ---
 
-Instructions on how to use the Smoosic application.  Note: this documentation is largely accurate, but pretty out of date with the changes over the last few months.
+Instructions on how to use the Smoosic application.  Updated 11/22/2022
 
 [User Help](https://github.com/AaronDavidNewman/Smoosic/wiki/User-Help)
 
