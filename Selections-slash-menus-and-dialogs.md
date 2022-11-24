@@ -1,4 +1,4 @@
-The buttons on the left (for L-to-R languages) bring up menus and dialogs.  These dialogs can also be accessed via the 'Slash' menus.
+The buttons on the left (for L-to-R languages) bring up menus and dialogs.  These dialogs can also be accessed via the 'Slash' keyboard sequences.
 
 For instance, slurs, ties, hairpins and other modifiers that work on a range of music are created from the 'Lines' menu.  You can access this via the slash menu:
 
