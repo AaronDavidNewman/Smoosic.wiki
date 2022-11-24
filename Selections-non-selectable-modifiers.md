@@ -1,4 +1,3 @@
-### Toggle modifiers (articulations)
 Some modifiers, such as articulations, aren't selectable.  The keys **h**, **i**, **j**, and **k** bring up articulations that aren't selectable, but are placed on the note automatically.  You can toggle position and on/off by repeating the key.
 
 Additional articulations are available from the of articulation button group.
