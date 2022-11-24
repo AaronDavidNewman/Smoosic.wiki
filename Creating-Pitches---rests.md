@@ -1,4 +1,3 @@
-### Notes part 3: rests
 You can toggle notes to rests by pressing **r** or **Delete**.
 
 In Smoosic, you can't truly delete a note - a 4/4 bar will always have 4 beats of music.  But you can 'hide' notes by creating invisible rests.  This is another use of **Delete**.
