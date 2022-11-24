@@ -1,4 +1,3 @@
-### Selections part 1
 Many operations in Smoosic act on the selected music.  You select the music the way you select text in a text app, with the **→** to move right, **←** to move left.   **Shift+→** expands the selection left, etc. 
 
 ![](https://imgur.com/5ZWq2Xe.gif)
