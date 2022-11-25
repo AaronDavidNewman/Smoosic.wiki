@@ -1,15 +1,8 @@
-### Welcome to Smoosic
-Smoosic was designed to allow you to enter music as fast as you can type, once you learn some basic commands and patterns.  While music can be entered in multiple ways, the fastest/easiest way to create or edit in Smoosic is to use some basic keyboard shortcuts.  
+[Welcome to Smoosic](https://github.com/AaronDavidNewman/Smoosic/wiki/Keyboard-Commands)
 
-You can customize the key bindings (which keys do what) by changing the files in `src/ui/keyBindings/` directory, or by providing your own bindings.  See the `custom-keybinding.html` in the project that demonstrates how to create your own key bindings.
+[Letter Notes](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-letter-notes)
 
-![](https://imgur.com/jJ5utJm.gif)
-
-### Notes from the keyboard
-Most key commands in Smoosic have a mnemonic device.  The keys **a-g** on the computer keyboard will enter a corresponding note, A-G, on the staff.  The default behavior is for the cursor to advance when a note is entered in this way.  This can be overridden in the 'Score Preferences' dialog. You navigate to the notes using the keyboard navigation arrows.
-
-![](https://imgur.com/lxR0NI7.gif)
-### Pitches part 1
+[Chromatics and Octaves](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-chromatics-and-octaves)
 You change notes chromatically using **-** and **=** key.  You can change the octave using the **_** (underscore) and **+** (plus) keys.   The mnemonic device for this is 'plus and minus' for raising and lowering pitches.  You can change the enharmonic spelling of the note using the **Shift+E** (mnemonic: E for enharmonic - get it?).  And **Shift+F** gives you a courtesy, or cautionary, accidental (mnemonic - F comes after E).
 
 ![](https://imgur.com/1tC94sV.gif)
