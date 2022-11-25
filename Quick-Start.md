@@ -9,7 +9,7 @@ Smoosic was designed to allow you to enter music as fast as you can type, once y
 
 [Chords](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-chords)
 
-[Rests](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-chords)
+[Rests](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-rests)
 
 ### Changing note duration
 Changing duration is a little different in Smoosic than other programs.  Rather than selecting a duration (quarter note, etc.), you change (increase/decrease) the duration of existing notes.
