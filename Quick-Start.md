@@ -16,7 +16,7 @@ Changing duration is a little different in Smoosic than other programs.  Rather 
 
 [Note Duration - notes and dots](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Duration---notes-and-dots)
 
-[Note Duration - tuplets](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Duration---tuplets)
+[Note Duration - tuplets](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Duration----tuplets)
 
 ### Selections
 Many operations in Smoosic act on the current selection.  Selections can be on music, modifiers (things like slurs that affect the music) or text.
