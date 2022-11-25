@@ -2,35 +2,27 @@
 Smoosic was designed to allow you to enter music as fast as you can type, once you learn some basic commands and patterns.  While music can be entered in multiple ways, the fastest/easiest way to create or edit in Smoosic is to use some basic keyboard shortcuts.
 
 ### Entering and changing notes
+
 [Letter Notes](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-letter-notes)
+
 [Chromatics and Octaves](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-chromatics-and-octaves)
+
 [Chords](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-chords)
-### Pitches part 2 - Chords
-You can create chords and intervals using the number keys along the top of the keyboard.  The **3** key makes a third, the **4** key a fourth, and so on.  **Shift+3** gives you the 3rd below.
 
-You can toggle selection to individual pitches by using **Shift+UpArrow**. So to create a G triad, starting with **g**, hit **3** for the 'B', **3** again for the 'D'.  So far, we have G major.  To lower the 3rd, **Shift+up** to select the 'B', then **-** to lower the pitch.
+### Changing note duration
 
-![](https://imgur.com/NGXRJQZ.gif)
+[Note Duration - notes and dots](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Duration-notes-and-dots)
 
-### Duration
-Changing duration is a little different in Smoosic than other programs.  Rather than selecting a duration (quarter note, etc.), you change (increase/decrease) the duration of existing notes.
+[Note Duration - Tuplets](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Duration-tuplets)
 
-You can change the length of notes using the **,** and **.** (comma and period) keys, which halve and double the note lengths, respectively.  You can add a dot to the length of the note (multiplying length by 3/2 for the first dot, and 5/4 for the second dot, if you like to think of it that way) or remove a dot, using the **>** (**Shift+,**) and **,**.  The mnemonic device for these is **>** makes note duration greater. **<**  makes note duration less.  (On most QWERTY keyboards, comma shifted is **<** and period shifted is **>**).
+[Note Duration - Tuplets](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Duration-tuplets)
 
-![](https://imgur.com/5ZWq2Xe.gif)
 
-### Duration part 2: Tuplets
-You can create tuplets from the keyboard by typing **Ctrl+3**, **Ctrl+5** or **Ctrl+7** for triplets, quintuplets, and septuplets, respectively.  Individual notes in a tuplet can be doubled and halved with the duration keys **-** (minus) and **=** (equals), just like non-tuplets.  You 'untupletify' a tuplet by **Ctrl+0**.
+### Selections
+Many operations in Smoosic act on the selected music.
 
-![](https://imgur.com/uBpQwXD.gif)
+[Selections- notes](https://github.com/AaronDavidNewman/Smoosic/wiki/Selections-notes)
 
-### Selections part 1
-Many operations in Smoosic act on the selected music.  You select the music the way you select text in a text app, with the **→** to move right, **←** to move left.   **Shift+→** expands the selection left, etc. 
-
-![](https://imgur.com/5ZWq2Xe.gif)
-
-In the last example, note how the selection is preserved as the notes get shorter.  When you change something, Smoosic will try to keep the selection as close as possible to what you had when the music changes.
-You can also use the mouse to select notes.  Selecting a range across multiple staves is not supported (yet).  But you can use **Control+click** to select notes in multiple staves.
 
 ### Selections part 2: Modifier selections
 
