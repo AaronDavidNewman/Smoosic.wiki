@@ -1,14 +1,10 @@
 ### Welcome to Smoosic
 Smoosic was designed to allow you to enter music as fast as you can type, once you learn some basic commands and patterns.  While music can be entered in multiple ways, the fastest/easiest way to create or edit in Smoosic is to use some basic keyboard shortcuts.
 
-## Entering and changing notes
+### Entering and changing notes
 [Letter Notes](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-letter-notes)
-
 [Chromatics and Octaves](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-chromatics-and-octaves)
-You change notes chromatically using **-** and **=** key.  You can change the octave using the **_** (underscore) and **+** (plus) keys.   The mnemonic device for this is 'plus and minus' for raising and lowering pitches.  You can change the enharmonic spelling of the note using the **Shift+E** (mnemonic: E for enharmonic - get it?).  And **Shift+F** gives you a courtesy, or cautionary, accidental (mnemonic - F comes after E).
-
-![](https://imgur.com/1tC94sV.gif)
-
+[Chords](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-chords)
 ### Pitches part 2 - Chords
 You can create chords and intervals using the number keys along the top of the keyboard.  The **3** key makes a third, the **4** key a fourth, and so on.  **Shift+3** gives you the 3rd below.
 
