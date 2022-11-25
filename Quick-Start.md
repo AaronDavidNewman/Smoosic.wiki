@@ -31,9 +31,9 @@ Many operations in Smoosic act on the current selection.  Selections can be on m
 
 ### Stems and Beams
 
-[Stem direction](https://github.com/AaronDavidNewman/Smoosic/wiki/Beams-and-stems---direction)
+[Stem direction](https://github.com/AaronDavidNewman/Smoosic/wiki/Beams-and-stems----direction)
 
-[Beam Groups](https://github.com/AaronDavidNewman/Smoosic/wiki/Beams-and-stems---beam-groups)
+[Beam Groups](https://github.com/AaronDavidNewman/Smoosic/wiki/Beams-and-stems----beam-groups)
 
 ### Adding and deleting Music
 
