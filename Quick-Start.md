@@ -1,5 +1,7 @@
-[Welcome to Smoosic](https://github.com/AaronDavidNewman/Smoosic/wiki/Keyboard-Commands)
+### Welcome to Smoosic
+Smoosic was designed to allow you to enter music as fast as you can type, once you learn some basic commands and patterns.  While music can be entered in multiple ways, the fastest/easiest way to create or edit in Smoosic is to use some basic keyboard shortcuts.
 
+## Entering and changing notes
 [Letter Notes](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-letter-notes)
 
 [Chromatics and Octaves](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-chromatics-and-octaves)
