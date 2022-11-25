@@ -12,6 +12,7 @@ Smoosic was designed to allow you to enter music as fast as you can type, once y
 [Rests](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Notes-chords)
 
 ### Changing note duration
+Changing duration is a little different in Smoosic than other programs.  Rather than selecting a duration (quarter note, etc.), you change (increase/decrease) the duration of existing notes.
 
 [Note Duration - notes and dots](https://github.com/AaronDavidNewman/Smoosic/wiki/Changing-Duration---notes-and-dots)
 
@@ -34,4 +35,11 @@ Many operations in Smoosic act on the current selection.  Selections can be on m
 [Stem direction](https://github.com/AaronDavidNewman/Smoosic/wiki/Beams-and-stems---direction)
 
 [Beam Groups](https://github.com/AaronDavidNewman/Smoosic/wiki/Beams-and-stems---beam-groups)
+
+### Adding and deleting Music
+
+[Add and delete Measures](https://github.com/AaronDavidNewman/Smoosic/wiki/Measures-adding-and-deleting)
+
+[Add and delete voices](https://github.com/AaronDavidNewman/Smoosic/wiki/Voices-create-delete)
+
 
