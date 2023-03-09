@@ -12,5 +12,5 @@ So, why make a candidate program at all?  I'm not a huge fan of working while so
 
 The interview is a practice session for interacting with the candidate IRL.  I need to know what it's like to give this candidate programming assignments, and interface with their code.  Do they ask questions?  Do they take my suggestions if they are on the wrong track, or at least understand them.  And can they analyze and understand what their own code does?
 
-So why _this_ particular question?  First, it does not require any specific 
+So why _this_ particular question?  First, it does not require any specific domain knowledge.  I've seen questions about the area under a histogram, for instance.  Aside from the fact that these questions tend to be a bit long for a typical interview time, my objection is that it is too much like playing a trivia game.  I feel the same way about questions very specific to programming language and certain keywords, like how to find an eigenvalue using 'numpy'.  Software engineering is a skill.  Facts can be looked up, but skills have to be acquired through effort.  Technology changes the skills that are required, but general programming skills transfer to different technologies.
 
